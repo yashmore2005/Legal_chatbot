@@ -1,0 +1,4 @@
+project_id = "idntqisxqolohgyjvfiy"
+
+[functions.legal-chat]
+verify_jwt = true

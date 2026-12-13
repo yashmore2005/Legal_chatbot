@@ -1,0 +1,17 @@
+{
+  "timestamp": "2025-11-07T05:02:06.371Z",
+  "retrieval_metrics": {
+    "Recall@1": "0.0%",
+    "Recall@3": "0.0%",
+    "Recall@5": "33.3%",
+    "MRR": "0.083"
+  },
+  "generation_metrics": {
+    "Citation Precision": "0.833",
+    "Citation Recall": "0.889",
+    "Citation F1": "0.822",
+    "Unigram Overlap": "0.723",
+    "Hallucinations": "3/3"
+  },
+  "test_cases": 3
+}

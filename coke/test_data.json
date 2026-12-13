@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "query": "What is Section 302?",
+        "gold_chunk_ids": [689],
+        "gold_answer": "Section 302 deals with punishment for murder. Whoever commits murder shall be punished with death or imprisonment for life.",
+        "generated_answer": "Section 302 prescribes punishment for murder with death or life imprisonment.",
+        "cited_chunk_ids": [689]
+    },
+    {
+        "id": 2,
+        "query": "What is punishment for theft?",
+        "gold_chunk_ids": [891],
+        "gold_answer": "Section 379 defines punishment for theft as imprisonment for a term which may extend to three years or with fine or both.",
+        "generated_answer": "Theft under Section 379 is punishable with imprisonment up to three years or fine or both.",
+        "cited_chunk_ids": [891, 894]
+    },
+    {
+        "id": 3,
+        "query": "What is murder according to IPC?",
+        "gold_chunk_ids": [689, 54, 55],
+        "gold_answer": "Murder is defined in IPC and punished under Section 302 with death or life imprisonment.",
+        "generated_answer": "Murder according to IPC Section 302 is punishable by death or life imprisonment.",
+        "cited_chunk_ids": [54, 55]
+    }
+]
